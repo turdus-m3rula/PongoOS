@@ -717,6 +717,10 @@ PONGO_EXPORT(fuse_lock);
 // drivers/recfg
 PONGO_EXPORT(recfg_soc_lock);
 
+// drivers/usb
+PONGO_EXPORT(usb_in_transfer);
+
+
 __asm__
 (
     ".section __DATA, __pongo_exports\n"
